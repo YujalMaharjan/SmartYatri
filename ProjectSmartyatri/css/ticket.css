@@ -1,0 +1,77 @@
+
+        /* Hide the buttons when generating PDF */
+        .hide-for-pdf {
+            display: none;
+        }
+        .ticket-container {
+            max-width: 600px;
+            margin: 20px auto;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .ticket-header {
+            background-color: #075cc3;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .ticket-header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        .ticket-header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+        }
+        .ticket-body {
+            padding: 20px;
+        }
+        .ticket-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed #eee;
+        }
+        .ticket-row:last-child {
+            border-bottom: none;
+        }
+        .label {
+            font-weight: bold;
+            color: #555;
+        }
+        .value {
+            color: #333;
+        }
+        .ticket-footer {
+            background-color: #f8f8f8;
+            padding: 15px;
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+        }
+        .busease {
+            color: #075cc3;
+            font-weight: bold;
+        }
+        .btn-container {
+            padding: 15px;
+            text-align: center;
+            background-color: #f8f8f8;
+        }
+        .btn {
+            background-color: #075cc3;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 0 5px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .btn:hover {
+            background-color: #0772f4;
+        }
+   

@@ -1,0 +1,213 @@
+
+        @font-face {
+            font-family: font;
+            src: url(../Condiment-Regular.ttf);
+        }
+        /* General Reset */
+        * {
+            padding: 0px;
+            margin: 0px;
+        }
+        /* Body */
+        body {
+            background-image: url(../Pictures/background_imageforuser.png);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+            font-family: "Titillium Web", Arial, Helvetica;
+        }
+        /* Wrapper */
+        .wrapper {
+            width: 100%;
+            margin: 0 auto;
+        }
+        /* Header */
+        .header {
+            display: flex;
+            width: 100%;
+            height: 60px;
+        }
+        .logo {
+            padding-left: 10px;
+            float: left;
+        }
+        .logo a {
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 50px;
+            font-family: font;
+        }
+        /* Navbar */
+        .nav {
+            background-color: rgba(17, 58, 85, 0.9);
+            width: 100%;
+            height: 44px;
+        }
+        .nav h1 {
+            margin: 0;
+            padding: 7px 20px;
+            float: left;
+            color: #fff;
+            font-size: 20px;
+        }
+        .nav2 ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            float: right;
+        }
+        .nav2 ul li {
+            display: inline;
+        }
+        .nav2 ul li a {
+            margin-left: 20px;
+            background-color: #195780;
+            border: none;
+            color: #fff;
+            text-decoration: none;
+            padding: 9.8px 20px;
+            float: left;
+            font-weight: bold;
+            border-radius: 10px;
+        }
+        .nav2 ul li a:hover {
+            background-color: white;
+            transition-duration: .5s;
+            color: #195780;
+        }
+        /* Footer */
+        .footer {
+            margin-top: 50px;
+            width: 100%;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            background-color: rgba(17, 58, 85, 0.9);
+        }
+        .footer p {
+            margin: 0;
+            padding: 0;
+            color: #fff;
+            text-align: center;
+            font-size: 20px;
+        }
+        /* Bus Container */
+        .container {
+            width: 100%;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+        }
+        .bus-container:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+        }
+        .bus-container{    
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            border-radius: 10px;
+            padding: 20px;
+            border: 2px solid black;
+            background-color: rgba(255, 255, 255, 0.8);
+            transition: box-shadow 0.3s, transform 0.3s;
+            width: 250px;
+            margin-top: 30px;
+        }
+        .seat {
+            border: 1px solid #ccc;
+            width: 40px;
+            height: 40px;
+            background-color: rgb(189, 189, 189);
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+        .seat.booked {
+            background-color: red;
+            color: white;
+            cursor: not-allowed;
+        }
+        .seat.selected {
+            background-color: #4caf50;
+        }
+        .seat:hover:not(.booked) {
+            background-color: #8bc34a;
+        }
+        /* Clear Fix */
+        .clear {
+            clear: both;
+        }
+        /* Adjusted Bus Layout */
+        .bus-layout {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-top: 20px;
+        }
+        /* Styling for Buttons */
+        .buttons {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #195780;
+            font-size: 16px;
+            font-weight: bold;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .buttons:hover {
+            background: #1c608d;
+        }
+        /* Color Box Styling */
+        .color-box {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            margin-right: 5px;
+            vertical-align: sub;
+            border: 1px solid #000;
+            border-radius: 50px;
+        }
+        .color-box.booked {
+            background-color: red;
+        }
+        .color-box.available {
+            background-color: rgb(189, 189, 189);
+        }
+        .color-box.selected {
+            background-color: #4caf50;
+        }
+        .bookedavailableselectedcontainer{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            margin-left: 10px;
+        }
+        .bookedavailableselectedcontainer h3 span{
+            margin-left: 25px;
+        }
+        .error-message {
+            color: red;
+            margin-top: 10px;
+            text-align: center;
+        }
+        .login-notice {
+            background-color: #fff3cd;
+            border: 1px solid #ffeeba;
+            color: #856404;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            text-align: center;
+        }
+  

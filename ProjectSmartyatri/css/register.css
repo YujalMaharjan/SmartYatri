@@ -1,0 +1,241 @@
+/* Basic styling for the registration form */
+* {
+    margin: 10 px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+form {
+    background: white;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    position: flex;
+}
+
+legend {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #667eea;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"] {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="password"]:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+}
+
+input[type="text"]:invalid,
+input[type="email"]:invalid,
+input[type="tel"]:invalid,
+input[type="password"]:invalid {
+    border-color: #ff4444;
+}
+
+input[type="text"]:valid,
+input[type="email"]:valid,
+input[type="tel"]:valid,
+input[type="password"]:valid {
+    border-color: #00aa00;
+}
+
+.button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 20px;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.button:active {
+    transform: translateY(0);
+}
+
+p {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+p a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/* Password strength indicator styles */
+.password-strength {
+    margin-top: 5px;
+    margin-bottom: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 3px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.password-strength.weak {
+    color: #ff4444;
+    background-color: #ffebee;
+    border: 1px solid #ffcdd2;
+}
+
+.password-strength.medium {
+    color: #ffaa00;
+    background-color: #fff8e1;
+    border: 1px solid #ffecb3;
+    /* padding: 50px; */
+}
+
+.password-strength.strong {
+    color: #00aa00;
+    background-color: #e8f5e8;
+    border: 1px solid #c8e6c9;
+}
+
+/* Phone number hint styles */
+.phone-hint {
+    font-size: 12px;
+    color: #666;
+    margin-top: -10px;
+    margin-bottom: 15px;
+    padding: 5px;
+    background-color: #f5f5f5;
+    border-radius: 3px;
+    text-align: center;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+    form {
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    legend {
+        font-size: 20px;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="password"] {
+        padding: 12px;
+        font-size: 14px;
+    }
+    
+    .button {
+        padding: 12px;
+        font-size: 16px;
+    }
+}
+
+/* Animation for form appearance */
+form {
+    animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Input field icons (optional enhancement) */
+input[type="text"]:focus::placeholder,
+input[type="email"]:focus::placeholder,
+input[type="tel"]:focus::placeholder,
+input[type="password"]:focus::placeholder {
+    color: transparent;
+}
+
+/* Error state styling */
+input:invalid:not(:focus):not(:placeholder-shown) {
+    border-color: #ff4444;
+    background-color: #ffebee;
+}
+
+/* Success state styling */
+input:valid:not(:focus):not(:placeholder-shown) {
+    border-color: #00aa00;
+    background-color: #e8f5e8;
+}
+
+/* Loading state for button */
+.button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Custom scrollbar for the page */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #667eea;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #764ba2;
+}

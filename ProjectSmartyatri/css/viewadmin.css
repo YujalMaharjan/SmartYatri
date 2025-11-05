@@ -1,0 +1,209 @@
+@font-face {
+            font-family: myfont;
+            src: url(../THE\ BOLD\ FONT\ -\ FREE\ VERSION\ -\ 2023.ttf);
+        }
+        @font-face {
+            font-family: font;
+            src: url(../Condiment-Regular.ttf);
+        }
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-image: url(background_image_for_admin.jpg);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+            font-family: "Titillium Web", Arial, Helvetica, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            color: #333;
+        }
+        .wrapper {
+            width: 100%;
+            margin: 0 auto;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background: rgba(255, 255, 255, 0.85);
+            padding-bottom: 30px;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            height: 60px;
+            background: rgba(19, 49, 48, 0.85);
+            padding-left: 15px;
+        }
+        .logo a {
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 48px;
+            font-family: font;
+            font-weight: bold;
+        }
+        .nav {
+            background-color: rgba(19, 49, 48, 0.9);
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+            height: 50px;
+        }
+        .nav h1 {
+            color: #fff;
+            font-size: 22px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        .nav2 ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            gap: 15px;
+        }
+        .nav2 ul li a {
+            background-color: rgba(19, 49, 48, 0.8);
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 22px;
+            font-weight: 700;
+            border-radius: 10px;
+            transition: background-color 0.4s ease, color 0.4s ease;
+            display: inline-block;
+        }
+        .nav2 ul li a:hover {
+            background-color: #fff;
+            color: #195780;
+        }
+        .container {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 30px 40px;
+        }
+        .container h1 {
+            font-family: myfont;
+            text-transform: uppercase;
+            font-size: 46px;
+            margin-bottom: 20px;
+            color: #19456b;
+            text-align: center;
+            letter-spacing: 2px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        }
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+        }
+        .dis {
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+            padding: 20px;
+            width: 320px;
+            text-align: center;
+            font-weight: 700;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border: 1px solid black; /* Added black border */
+        }
+        .dis:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+        }
+        .userimagecontainer img {
+            width: 60%;
+            max-width: 160px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            filter: drop-shadow(2px 4px 6px rgba(0, 0, 0, 0.1));
+        }
+        .dis label {
+            font-size: 16px;
+            margin: 8px 0;
+            color: #222;
+        }
+        .divide_button {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 15px;
+            width: 100%;
+        }
+        button {
+            padding: 12px 0;
+            font-weight: 700;
+            font-size: 16px;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            width: 100%;
+        }
+        button.cancel_button {
+            background-color: #ff4d4d;
+            color: white;
+        }
+        button.cancel_button:hover {
+            background-color: #c70000;
+            transform: scale(1.05);
+        }
+        button.update_button {
+            background-color: #28a745;
+            color: white;
+        }
+        button.update_button:hover {
+            background-color: #218838;
+            transform: scale(1.05);
+        }
+        button.view_button {
+            background-color: #075cc3;
+            color: white;
+        }
+        button.view_button:hover {
+            background-color: #0772f4;
+            transform: scale(1.05);
+        }
+        .footer {
+            margin-top: auto;
+            background-color: rgba(19, 49, 48, 0.9);
+            padding: 15px 0;
+        }
+        .footer p {
+            color: #fff;
+            font-size: 18px;
+            text-align: center;
+            font-weight: 600;
+            font-family: Arial, sans-serif;
+        }
+        @media (max-width: 768px) {
+            .grid {
+                justify-content: center;
+                gap: 25px;
+            }
+            .container {
+                padding: 20px 15px;
+            }
+            .nav h1 {
+                font-size: 18px;
+            }
+            .nav2 ul li a {
+                padding: 8px 15px;
+                font-size: 14px;
+            }
+            .dis {
+                width: 90vw;
+            }
+        }
